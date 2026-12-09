@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="refresh" content="0;url=https://boosty.to/cheyzet">
+  <title>Переход...</title>
+  <script>
+    window.location.replace("https://boosty.to/cheyzet");
+  </script>
+</head>
+<body>
+  <p>Если переадресация не произошла автоматически, <a href="https://boosty.to/cheyzet" rel="noreferrer">нажмите сюда</a>.</p>
+</body>
+</html>
+
